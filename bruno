@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rick and Morty Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main>
+        <header>
+            <h1>🛸 Quem é esse personagem?</h1>
+            <p>Teste seus conhecimentos sobre Rick and Morty!</p>
+        </header>
+
+        <section class="panel">
+
+            <p id="round">Pergunta 1</p>
+
+            <img id="portrait" src="" alt="Personagem">
+
+            <h2>Quem é esse personagem?</h2>
+
+            <div id="answers" class="answers"></div>
+
+            <p id="feedback"></p>
+
+            <button id="next" disabled>
+                Próxima pergunta
+            </button>
+
+            <p id="score">Pontuação: 0</p>
+
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
